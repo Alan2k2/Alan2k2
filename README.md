@@ -99,21 +99,25 @@ My current focus is **CnA Framework**, a modular PHP platform that brings togeth
 
 ---
 
+---
+
 ## GitHub activity
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Alan2k2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9"
-    alt="Alan's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alan2k2&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"
-    alt="Most used languages"
-  />
+  <a href="https://github.com/Alan2k2?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+  </a>
+  <a href="https://github.com/Alan2k2?tab=overview">
+    <img src="https://img.shields.io/badge/View%20contributions-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View contributions">
+  </a>
+  <a href="https://github.com/Alan2k2/CnA-Framework">
+    <img src="https://img.shields.io/badge/Featured%20project-CnA%20Framework-312E81?style=for-the-badge&logo=php&logoColor=white" alt="Explore CnA Framework">
+  </a>
 </p>
 
+<p align="center">
+  Browse my repositories and contribution history on GitHub.
+</p>
 ---
 
 <p align="center">

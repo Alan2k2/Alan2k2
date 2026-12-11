@@ -1,73 +1,125 @@
-<!-- Replace ALAN2K2 with your GitHub username if you reuse this template. -->
-
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,45:312E81,100:0E7490&height=220&section=header&text=Alan%20Shaju&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Senior%20Full%20Stack%20Engineer%20%7C%20Product%20Builder&descSize=17&descAlignY=59&animation=fadeIn"
-    width="100%"
-    alt="Alan Shaju — Senior Full Stack Engineer"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:0E7490&height=220&section=header&text=Alan%20Shaju&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20Software%20Builder&descSize=18&descAlignY=60" width="100%" alt="Alan Shaju — Full Stack Engineer">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Alan2k2">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+useful+software%2C+from+idea+to+deployment;PHP+%C2%B7+Laravel+%C2%B7+Python+%C2%B7+React;Creator+of+the+CnA+Framework;Focused+on+clean+architecture+and+secure+systems" alt="Animated introduction" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Alan2k2?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20my%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects">
-  </a>
   <a href="https://www.linkedin.com/in/alanshaju2k2/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
   </a>
+  <a href="https://github.com/Alan2k2?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories">
+  </a>
+</p>
+
+<p align="center">
+  <em>I turn ideas into useful software—from backend systems and web platforms to mobile apps and browser games.</em>
 </p>
 
 ---
 
-## Building software with a focus on the details
+## 👋 About me
 
-I’m **Alan Shaju**, a Senior Full Stack Engineer based in Kerala, India. I build web applications and developer tools across the stack—from backend architecture and APIs to user-facing interfaces.
+I’m **Alan Shaju**, a full stack engineer based in Kerala, India. I work across backend development, frontend experiences, mobile apps, and application architecture.
 
-My current focus is **CnA Framework**, a modular PHP platform that brings together application architecture, security tooling, AI capabilities, and frontend integration.
+I enjoy building software that solves practical problems, learning through hands-on projects, and taking ideas from an initial concept toward a working product.
 
-> **My approach:** understand the problem, design clear boundaries, and build software that is practical to maintain.
+- 🧱 Building **CnA Framework**, a modular PHP application platform
+- 🛒 Exploring marketplace products with **Partzoo**
+- 🎮 Creating browser games, including **Snake Arcade** and **Quiz Club**
+- 🔐 Interested in application security and secure software design
 
 ---
 
-## Featured work
+## 🚀 Featured projects
 
 <table>
   <tr>
-    <td width="100%">
-      <h3>🚀 CnA Framework</h3>
-      <p>A modular PHP application platform with a CLI, ORM, security tooling, AI components, and a Vite-powered frontend engine.</p>
+    <td width="50%" valign="top">
+      <h3>🧱 CnA Framework</h3>
+      <p>A modular PHP application platform with a CLI, ORM, security tools, AI components, and Vite frontend integration.</p>
       <p>
         <a href="https://github.com/Alan2k2/CnA-Framework">
-          <img src="https://img.shields.io/badge/Source%20Code-View%20on%20GitHub-181717?style=flat-square&logo=github" alt="View CnA Framework source">
+          <img src="https://img.shields.io/badge/Explore-Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore CnA Framework source code">
         </a>
-        <a href="https://alan2k2.github.io/CnA-Framework/">
-          <img src="https://img.shields.io/badge/Live%20Demo-Open-0E7490?style=flat-square" alt="Open CnA Framework demo">
+      </p>
+      <p><sub>PHP · Composer · Vite</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 Partzoo</h3>
+      <p>An automobile-parts marketplace concept connecting customers, parts shops, and workshops through mobile and backend applications.</p>
+      <p>
+        <a href="https://github.com/Alan2k2/partzoo">
+          <img src="https://img.shields.io/badge/Explore-Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Partzoo source code">
         </a>
-        <img src="https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.4+">
+      </p>
+      <p><sub>Flutter · Python · MySQL</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 ERP Software</h3>
+      <p>An ERP software project focused on business operations and connected workflows.</p>
+      <p>
+        <a href="https://github.com/Alan2k2/erp-software">
+          <img src="https://img.shields.io/badge/Explore-Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore ERP Software">
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏍️ Riding Booking App</h3>
+      <p>A ride-booking application project for exploring a complete app experience.</p>
+      <p>
+        <a href="https://github.com/Alan2k2/RidingBookingApp">
+          <img src="https://img.shields.io/badge/Explore-Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Riding Booking App">
+        </a>
       </p>
     </td>
   </tr>
 </table>
 
-### More projects
+---
 
-| Project | What it is |
-|---|---|
-| [Partzoo](https://github.com/Alan2k2/partzoo) | Spare-parts marketplace project |
-| [ERP Software](https://github.com/Alan2k2/erp-software) | ERP software project |
-| [Riding Booking App](https://github.com/Alan2k2/RidingBookingApp) | Ride booking application project |
-| [Miner Safety Device](https://github.com/Alan2k2/minersafety-device) | Mining safety device project |
-| [Dream Designs Interiors](https://github.com/Alan2k2/dreamdesignsinteriors.in) | Interior design website project |
+## 🎮 Games & interactive projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐍 Snake Arcade</h3>
+      <p>A browser-based arcade game with keyboard and touch controls, multiple modes, adjustable speed, and saved high scores.</p>
+      <p>
+        <a href="https://github.com/Alan2k2/Snakegame.org">
+          <img src="https://img.shields.io/badge/Play%20project-View%20repository-312E81?style=for-the-badge&logo=github&logoColor=white" alt="View Snake Arcade project">
+        </a>
+      </p>
+      <p><sub>Browser game · JavaScript · Original Java version</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Quiz Club</h3>
+      <p>A quiz game with general knowledge and mental-math rounds, difficulty levels, answer reviews, and score tracking.</p>
+      <p>
+        <a href="https://github.com/Alan2k2/Quiz-game.py">
+          <img src="https://img.shields.io/badge/Play%20project-View%20repository-312E81?style=for-the-badge&logo=github&logoColor=white" alt="View Quiz Club project">
+        </a>
+      </p>
+      <p><sub>Browser game · Python terminal version</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Engineering toolkit
+## 🎨 Portfolio & web projects
+
+| Project | Description |
+|---|---|
+| [Alan Shaju Portfolio](https://github.com/Alan2k2/Alan-shaju.com) | Personal portfolio website project |
+| [Dream Designs Interiors](https://github.com/Alan2k2/dreamdesignsinteriors.in) | Website project for an interior design business |
+| [Infinity Group](https://github.com/Alan2k2/infinitygroup) | Business website project |
+| [IPCS Global Landing Page](https://github.com/Alan2k2/IPCSGlobal.com-Landingpage) | Landing page project |
+
+---
+
+## 🛠️ Technologies I work with
 
 <p>
   <strong>Backend</strong><br>
@@ -88,49 +140,31 @@ My current focus is **CnA Framework**, a modular PHP platform that brings togeth
 </p>
 
 <p>
-  <strong>Data & delivery</strong><br>
+  <strong>Databases & tools</strong><br>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="Linux">
 </p>
 
 ---
 
----
-
-## GitHub activity
+## 🤝 Let’s connect
 
 <p align="center">
-  <a href="https://github.com/Alan2k2?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+  <a href="https://www.linkedin.com/in/alanshaju2k2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Alan%20Shaju-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Alan Shaju on LinkedIn">
   </a>
-  <a href="https://github.com/Alan2k2?tab=overview">
-    <img src="https://img.shields.io/badge/View%20contributions-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View contributions">
-  </a>
-  <a href="https://github.com/Alan2k2/CnA-Framework">
-    <img src="https://img.shields.io/badge/Featured%20project-CnA%20Framework-312E81?style=for-the-badge&logo=php&logoColor=white" alt="Explore CnA Framework">
+  <a href="https://github.com/Alan2k2">
+    <img src="https://img.shields.io/badge/GitHub-Alan2k2-181717?style=for-the-badge&logo=github&logoColor=white" alt="Alan2k2 on GitHub">
   </a>
 </p>
 
 <p align="center">
-  Browse my repositories and contribution history on GitHub.
-</p>
----
-
-<p align="center">
-  <strong>Have a project in mind?</strong><br>
-  <a href="https://www.linkedin.com/in/alanshaju2k2/">Let’s connect</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Alan2k2">Explore my GitHub</a>
+  <sub>Thanks for visiting. Have a look around and explore what I’m building.</sub>
 </p>
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,55:312E81,100:101828&height=100&section=footer"
-    width="100%"
-    alt=""
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:312E81,100:111827&height=110&section=footer" width="100%" alt="">
 </p>
